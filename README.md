@@ -47,6 +47,6 @@ Accuracy on this task is near 100% in almost every setting, so it cannot separat
 
 ## Acknowledgments
 
-Swarit was my partner on the original project, proposing noise as an independent variable and making the project presentation and website. I did all the coding and experimentation. The model, experiments, and analysis are mine. Claude wrote this README, and I verified its accuracy.
+Swarit was my partner on the original project, proposing noise as an independent variable and making the project presentation and website. I did all the coding and experimentation. The model, experiments, and analysis were conducted by me. Claude wrote this README, and I verified its accuracy.
 
 License: MIT.
