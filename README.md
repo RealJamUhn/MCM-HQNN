@@ -37,7 +37,7 @@ I ran each combination by hand, so there is no sweep script. MCM on three layers
 
 ## Reading the results
 
-Accuracy on this task is near 100% in almost every setting, so it cannot separate the settings. I compared them by how quickly the loss fell toward zero. We measured ideal MCM by how close the loss curve was to 0 once accuracy hit near 100%. The printed loss is that of the last mini-batch in each round (3 images), so it is noisy.
+Accuracy on this task is near 100% in almost every setting, so it cannot separate the settings. We measured ideal MCM by how close the loss curve was to 0 once accuracy hit near 100%. The printed loss is that of the last mini-batch in each round (3 images), so it is noisy.
 
 ## Limitations
 
